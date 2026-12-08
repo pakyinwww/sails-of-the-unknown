@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Noto Serif TC", Georgia, "Times New Roman", serif;
+    background-color: #1b1510;
+    color: #2b1d12;
+  }
+}
+
+.font-display {
+  font-family: "Cinzel", "Noto Serif TC", Georgia, serif;
+}
+
+.parchment-panel {
+  background: linear-gradient(180deg, #f6ecd5 0%, #ead8b3 100%);
+  border: 2px solid #6b4c2a;
+  box-shadow:
+    0 10px 28px rgba(24, 15, 8, 0.42),
+    inset 0 0 0 1px rgba(255, 248, 228, 0.65);
+}
+
+.parchment-card {
+  background: rgba(250, 242, 224, 0.85);
+  border: 1px solid rgba(107, 76, 42, 0.45);
+}
+
+.wax-btn {
+  background: linear-gradient(180deg, #a83c24 0%, #7d2816 100%);
+  color: #fdf6e6;
+  border: 1px solid #52180c;
+  box-shadow: 0 2px 6px rgba(40, 12, 6, 0.35);
+}
+
+.wax-btn:hover:not(:disabled) {
+  background: linear-gradient(180deg, #bd462b 0%, #8f2f1a 100%);
+}
+
+.brass-btn {
+  background: linear-gradient(180deg, #d7b46a 0%, #b58939 100%);
+  color: #28190b;
+  border: 1px solid #6b4c2a;
+}
+
+.brass-btn:hover:not(:disabled) {
+  background: linear-gradient(180deg, #e2c27c 0%, #c49845 100%);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(107, 76, 42, 0.12);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(107, 76, 42, 0.45);
+  border-radius: 4px;
+}
